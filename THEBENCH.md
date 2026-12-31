@@ -264,7 +264,7 @@ Keep the working name for the folder; pick the launch name with the entity name 
 
 ## 13. Decisions (Jack, 2026-11-06)
 
-1. Phase 1 scope: **open; Jack wants the options discussed** before choosing (see the WetSpark session of 2026-11-06).
+1. Phase 1 scope: Arizona, lawyers rating judges and each other (Jack, 2026-12-28); lawyers rating lawyers moves up from phase 2 (§9).
 2. Own entity at launch; WetSpark incubates it until then.
 3. The repo is public.
 4. WetSpark portfolio: `lab`, private (off the site).
